@@ -65,7 +65,7 @@
     "eslint-config-unjs": "^0.4.1",
     "prettier": "^3.3.3",
     "typescript": "^5.6.3",
-    "vitest": "^2.1.4"
+    "vitest": "^3.2.6"
   },
   "peerDependencies": {
     "typescript": "^5.6.3"
